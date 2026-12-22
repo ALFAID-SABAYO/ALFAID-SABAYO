@@ -1,6 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Alfaid%20Sabayo&fontSize=48&fontColor=64ffda&animation=fadeIn&desc=Full%20Stack%20Developer&descAlignY=60" alt="Alfaid Sabayo, Full Stack Developer" />
-</p>
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Alfaid%20Sabayo&fontSize=48&fontColor=64ffda&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58" alt="Alfaid Sabayo, Full Stack Developer" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=64FFDA&center=true&vCenter=true&width=600&lines=React+%7C+Next.js+%7C+Node.js+%7C+ASP.NET+Core;Final-year+CS+student+at+SZABIST%2C+Karachi;Open+to+internship+opportunities" alt="Typing animation" />
