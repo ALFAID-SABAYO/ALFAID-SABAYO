@@ -61,3 +61,7 @@ I'm a final-year Computer Science student at SZABIST, Karachi. I build full stac
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" alt="" />
 </p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ALFAID-SABAYO&show_icons=true&bg_color=0b1930&title_color=64ffda&icon_color=64ffda&text_color=8892b0&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=ALFAID-SABAYO&background=0b1930&ring=64ffda&fire=64ffda&currStreakLabel=64ffda&sideNums=64d8ff&currStreakNum=64d8ff&sideLabels=64d8ff&dates=ccd6f6&hide_border=true" alt="GitHub streak" />
+</p>
