@@ -1,5 +1,5 @@
 <div align="center">
-  <!-- Gradient Header Banner (Capsule Render) -->
+  <!-- Gradient Header Banner -->
   <img src="https://vercel.app" width="100%" />
 
   <!-- Animated Typing Text -->
