@@ -1,33 +1,63 @@
-<h1 align="center">Alfaid Sabayo</h1> <p align="center">Final-year Computer Science student at SZABIST, Karachi<br> Full Stack Developer | Open to internship opportunities</p>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Alfaid%20Sabayo&fontSize=48&fontColor=64ffda&animation=fadeIn&desc=Full%20Stack%20Developer&descAlignY=60" alt="Alfaid Sabayo, Full Stack Developer" />
+</p>
 
-<p align="center">   <a href="https://linkedin.com/in/alfaid-sabayo">LinkedIn</a> |   <a href="mailto:faid.sabayo@gmail.com">Email</a> |   <a href="https://portfolio-xi-sage-yegj443rpf.vercel.app/">Portfolio</a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=64FFDA&center=true&vCenter=true&width=600&lines=React+%7C+Next.js+%7C+Node.js+%7C+ASP.NET+Core;Final-year+CS+student+at+SZABIST%2C+Karachi;Open+to+internship+opportunities" alt="Typing animation" />
+</p>
 
-## About me
-I build full stack web apps with React, Next.js, Node.js and ASP.NET Core. I am currently working as a freelance frontend developer, and I am learning Power BI to work with data and dashboards.
+<p align="center">
+  <a href="https://linkedin.com/in/alfaid-sabayo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:faid.sabayo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://portfolio-xi-sage-yegj443rpf.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+</p>
 
-## Tech stack
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+## 🧠 About me
+I'm a final-year Computer Science student at SZABIST, Karachi. I build full stack web apps with React, Next.js, Node.js and ASP.NET Core. I currently work as a freelance frontend developer (Next.js, React, TypeScript), and I'm learning Power BI for data and dashboards.
 
-## Featured projects
+**Looking for a Full Stack Developer internship.**
+
+## 💻 Tech stack
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+### Backend
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+</p>
+
+### Databases & Tools
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+## 🚀 Featured projects
 - [**SkillForge**](https://github.com/ALFAID-SABAYO/Skill-forge): AI corporate training platform with 4 user roles and 4 Anthropic API features
 - [**Real Estate Price Prediction (Pakistan)**](https://github.com/ALFAID-SABAYO/PROAI.PK): 3 ML models trained on 97,910 listings, best R² score 0.90
 - [**Hospital Management System**](https://github.com/ALFAID-SABAYO/hospital-management-system): role-based ASP.NET Core MVC app with doctor scheduling, appointments, billing and medical records
-- [**Coursify-Online-Learning-Platform**](https://github.com/ALFAID-SABAYO/coursify-online-learning-platform): Udemy-inspired learning platform in C# with roles, certificates and payments
-- [**Freelance Marketplace**](https://github.com/ALFAID-SABAYO/freelance-marketplace-dbms): PostgreSQL based jobs and bidding system with a Chart.js dashboard
+- [**Coursify Online Learning Platform**](https://github.com/ALFAID-SABAYO/coursify-online-learning-platform): Udemy-inspired learning platform in C# with roles, certificates and payments
+- [**Freelance Marketplace**](https://github.com/ALFAID-SABAYO/freelance-marketplace-dbms): PostgreSQL-based jobs and bidding system with a Chart.js dashboard
 
-## Currently
-- Freelance frontend developer (Next.js, React, TypeScript)
-- Looking for a Full Stack Developer internship
- update it
+## 📊 GitHub activity
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ALFAID-SABAYO/ALFAID-SABAYO/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/ALFAID-SABAYO/ALFAID-SABAYO/output/snake.svg" alt="Contribution snake animation" />
+  </picture>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" alt="" />
+</p>
